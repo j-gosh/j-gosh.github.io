@@ -1,86 +1,78 @@
 # Justin Goshorn
 
-Harrisburg, Pennsylvania
+Harrisburg, PA (Open to Remote)
 Email: goshornjustin3@gmail.com | LinkedIn: https://www.linkedin.com/in/justin-g-494652230/
-GitHub: https://github.com/goshornjustin/ | Portfolio: https://goshornjustin.github.io/
+GitHub: https://github.com/j-gosh | Portfolio: https://j-gosh.github.io/
 
-Mobile Development specialist with 3+ years delivering production cross-platform applications across defense, fintech, and IoT industries. Proven track record of taking apps from zero to App Store launch in under 90 days and reducing bugs by 90% through comprehensive testing strategies. Experienced bridging with native Android and iOS layers including JNI, Dart FFI, and Bluetooth integrations.
+Cross-platform mobile developer with hands-on native Android and iOS work and 3+ years shipping production apps across defense, fintech, health tech, and IoT. Deep experience bridging Flutter to native code (Java, Swift, JNI, Dart FFI) for Bluetooth and USB connected hardware and regulated products. Track record of stepping into an existing codebase, stabilizing it, and shipping to both app stores within a month, and cutting bugs by 90% through automated testing.
 
 ## Skills
 
-- **Mobile & Integrations:** Riverpod | Flutter Bloc | Deep Linking, QR/Barcode Scanning | 2D Animations | Rive animations | Hive | USB Serial | Bluetooth | Push Notifications | FFI | Method Channels
-- **Languages & Frameworks:** Flutter | Dart | React Native | Kotlin | Swift | Java | C#
-- **Backend & APIs:** SQL | NoSQL | Firebase | Supabase | .NET Libraries | Encryption | Offline Storage
-- **Tools & Practices:** Agile | CI/CD | Git | Automated Testing | Technical Documentation | Clean Architecture
+- **Cross-Platform:** Flutter | Dart | Riverpod | Flutter Bloc | Hive | Bluetooth | USB Serial | Push Notifications | Deep Linking | QR/Barcode Scanning | Rive Animation | Widgetbook | React Native | Zustand | TanStack Query | Redux | WatermelonDB
+- **Native & Platform:** Java | Kotlin | Swift | JNI | C++ Library Interop | Method Channels | Dart FFI | Home Screen Widgets
+- **App Store & Release:** App Store Connect | Google Play Console | TestFlight | Code Signing & Provisioning | Store Review Compliance | CI/CD (GitHub Actions)
+- **Backend & Cloud:** REST API | WebSocket | AWS (Cognito, Amplify) | SQL | NoSQL | Firebase | Supabase | C# / .NET Libraries | Encryption | Offline Storage
+- **Tools & Practices:** Figma | Miro | Linear | Bruno | Claude Code (AI-assisted development) | Git | Agile | Automated Testing | Clean Architecture | Design Systems | Package Publishing (pub.dev) | Technical Documentation
 
 ## Experience
 
-### Mobile Developer (Contract) | Confidential Defense Client | Remote
+### Senior Mobile Developer (Contract) | Ventoscity | Remote
+*September 2026 – November 2026*
+
+- Took an in-progress Flutter app for a Bluetooth gut-health monitor to App Store and Google Play launch in one month as one of two core mobile developers, stabilizing the codebase and helping grow the test suite from 1 test file to 160 (1,400+ tests, 90%+ coverage) with GitHub Actions CI.
+- Traced 4–7s API cold starts to the AWS database connection pool and guided the backend fix that cut typical loads to 1.1–1.5s, then ran a 16-point performance audit across app and backend.
+- Led the UI overhaul, turning Figma designs into a design system (theme tokens, component library, Widgetbook catalog) and rebuilding core screens, the 24-hour device recording flow, and App Store–required account deletion and Cognito re-auth.
+- App Store: https://apps.apple.com/us/app/ventos/id6743567127
+- Google Play: https://play.google.com/store/apps/details?id=com.ventos&hl=en_US
+
+### Senior Mobile Developer (Contract) | Wilcox Industries Corp. | Remote
 *March 2026 – May 2026*
 
-- Architected and delivered an Android application enabling end users to configure a Close Quarters Sight.
-- Integrated real time reticle configurations via Bluetooth and USB using JSON RPC returning reticle data from the firmware under 800ms in worst cases.
-- Architected a flexible data model supporting multiple weapon profiles with up to three customizable reticles each, enabling tailored configurations per operational scenario.
-- Integrated JNI method channels to leverage a ballistics library for high-precision ballistic calculations, bridging Flutter and native Android layers.
-- Integrated offline data storage using Hive to retain reticle configurations across sessions without connection dependency.
-- Designed and implemented custom widgets and views to meet strict UI/UX specifications, ensuring precise reticle rendering and intuitive user interaction.
-- Worked with a team of 10 electrical, mechanical, and firmware engineers to ensure 100% accuracy with reticle components and design.
-- Application delivered and pending DoD contract award.
+- Built the Android companion app for the Wilcox VIPR, a digital-reticle weapon sight publicly launched in September 2026, architecting the app and its core screens alongside a 10-person team of electrical, mechanical, and firmware engineers.
+- Built the reticle template editor and weapon profile system, letting operators design custom reticles and store multiple profiles with up to three reticles each, persisted offline with Hive.
+- Integrated the Applied Ballistics C++ library through Java JNI bindings and Flutter method channels to calculate live bullet-drop holds for each weapon and ammunition profile.
+- Fine-tuned the Bluetooth and USB connections to the sight for real-time reticle updates (under 800ms worst case).
+- VIPR Product Page: https://wilcoxind.com/products/combat-systems/fire-control-systems/vipr
 
-### Mobile Developer (Contract) | One Tank Propane Monitoring Solutions | Remote
-*October 2025 – March 2026*
-
-- Converted legacy Android and iOS application into a cross-platform Flutter production app actively being used by 100+ One Tank customers.
-- Integrated real-time tank monitoring through REST API giving the app load times of 200ms for tank lists exceeding 50 entries.
-- Designed custom gauges, widgets, and graphs for intuitive visualization of real-time customer tank data.
-- Integrated real-time alerts and push notifications to proactively warn customers of low tank levels and anomalies.
-- Created offline user data caching and encrypted storage for sensitive customer account credentials as per One-Tank customer safety requirements.
-- Live on app stores under the name One-Tank Pulse Monitor.
-- Apple Store: https://apps.apple.com/us/app/one-tank-pulse-monitor/id6761924171
-- Google Play: https://play.google.com/store/apps/details?id=com.lpg_tank_solutions.one_tank
-
-### Mobile Developer (Contract) | PopStock Educational Services | Remote
-*September 2025 – November 2025*
-
-- Converted Android/Kotlin MVP into a cross-platform Flutter production app.
-- Integrated real-time stock trading, in-app currency, and live market data, gamifying financial education for students.
-- Implemented secure storage and authentication workflows to protect user data and ensure compliance with COPPA and FERPA.
-- Built WebSocket integrations for low-latency trading and interactive classroom updates with 500ms load times.
-- Developed custom character animations using Rive to create engaging, interactive user experiences.
-- Delivered for App Store deployment.
-
-### Independent Mobile Consultant | The Big 3 LLC | Remote
+### Founder & Independent Mobile Consultant | The Big 3 LLC | Remote
 *June 2023 – Present*
 
-- Architected an AI-powered dietary analysis app featuring on-device machine learning for personalized nutrient recommendations — sole developer from wireframe to App Store launch.
-- Built a privacy-first menstrual cycle tracker with encrypted offline storage, interactive calendar, and push notifications — zero data leaves the device.
-- Reduced application bugs by 90% across client projects through comprehensive unit, widget, and integration testing suites.
-- Enabled Flutter/native interop by leveraging Dart FFI to execute C# logic within mobile applications, bridging .NET libraries into cross-platform workflows.
-- Accelerated deployment cycles through automated CI/CD pipelines, reducing manual release errors.
-- Integrated Firebase, deep linking, QR scanning, and offline storage across multiple production applications.
+Run a mobile development consultancy delivering production mobile applications across IoT, fintech, and health.
+
+#### One Tank Propane Monitoring | IoT / Remote Monitoring
+*October 2025 – March 2026*
+
+- Migrated legacy native Java (Android) and Swift (iOS) codebases into one cross-platform Flutter app, reusing data models where possible; now used by 100+ customers as *One-Tank Pulse Monitor* on both app stores.
+- Built real-time tank monitoring over REST (200ms loads for 50+ entry lists) with custom gauges and graphs, push alerts for low levels and anomalies, and encrypted offline caching of account credentials.
+- App Store: https://apps.apple.com/us/app/one-tank-pulse-monitor/id6761924171
+- Google Play: https://play.google.com/store/apps/details?id=com.lpg_tank_solutions.one_tank&hl=en_US
+
+#### PopStock Educational Services | Fintech / EdTech
+*September 2025 – November 2025*
+
+- Converted a Kotlin MVP into a cross-platform Flutter app that gamifies financial education through real-time stock trading, in-app currency, and Rive character animations.
+- Built WebSocket integrations for live market data and classroom updates at 500ms load times, with secure authentication and storage compliant with COPPA and FERPA.
+
+#### Additional Client Work
+*June 2023 – Present*
+
+- Sole developer of an AI-powered dietary analysis app with on-device ML and a privacy-first cycle tracker with fully on-device encrypted storage.
 
 ## Projects
 
-### NTWKD – Productivity Contact Sharing App
-Cross-platform Flutter productivity app for streamlined professional contact sharing, live on both Apple Store and Google Play.
+### NTWKD – Productivity Contact-Sharing App
 
+- Cross-platform app for professional contact sharing with real-time profiles and native home-screen widgets on iOS and Android that display the user's QR code for faster sharing.
 - App Store: https://apps.apple.com/us/app/ntwkd/id6465403912
-- Google Play: https://play.google.com/store/apps/details?id=com.Morgana.youCard&hl=en_US&gl=US
-- Built with Flutter and Firebase supporting real-time contact sharing and user profiles
-- Implemented CI/CD pipeline for automated deployment to both platforms
-- 100+ downloads
+- Google Play: https://play.google.com/store/apps/details?id=com.Morgana.youCard
 
-### Fitness & Nutrition Application | Personal Project
-GitHub: https://github.com/goshornjustin/FitnessApp
+### Open Source – Flutter Chat Packages
 
-- Nutrition and diet Tracking with workout logging.
-
-### Video Chat Application | Personal Project
-GitHub: https://github.com/goshornjustin/ChatApp
-
-- Social app with live video chat, in app messaging between users, media sharing, location sharing.
+- Published two packages on pub.dev under The Big 3's verified publisher: a pure-Dart messaging core (models, link previews, 15-language localization) and a theme-able Flutter chat UI kit.
+- chat_message_core: https://pub.dev/packages/chat_message_core
+- chat_message_ui_kit: https://pub.dev/packages/chat_message_ui_kit
 
 ## Education
 
-**Bachelor of Science Management Information Systems** | Penn State University
-Application Development Concentration • Graduated December 2022
+**B.S., Management Information Systems** | Penn State University
+Application Development Concentration
